@@ -1,6 +1,6 @@
 <!-- Özel Kapak Görseli -->
 <p align="center">
-  <img src="./banner.jpg" alt="Kerem Baş Kapak Görseli" width="100%" />
+  <img src="./banners.jpg" alt="Kerem Baş Kapak Görseli" width="100%" />
 </p>
 
 <!-- Hareketli Daktilo Başlığı -->
