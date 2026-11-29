@@ -14,13 +14,11 @@
 
 ### Hakkımda
 
-Bilgisayar Mühendisliği öğrencisi olarak yazılım geliştirme, oyun tasarımı ve yapay zeka alanlarında kendimi geliştirmeye odaklanıyorum. Öğrendiğim teorik bilgileri küçük ölçekli de olsa çalışan prototiplere ve projelere dönüştürerek pratik yapmayı seviyorum.
+Bilgisayar Mühendisliği öğrencisi olarak asıl hedefim ve tutkum olan yapay zeka, makine öğrenmesi ve veri bilimi alanlarında kendimi geliştirmeye odaklanıyorum. Teorik mühendislik temellerini pratik, veri odaklı ve çalışan yapay zeka modellerine dönüştürmek için çalışıyorum. Oyun geliştirme ise benim için yeni mekanikler denediğim, hobi olarak keyif aldığım yaratıcı bir uğraş.
 
-- **Oyun & 3D:** Unity (C#) ve Blender ile 3D oyun mekanikleri ve modüler varlıklar üzerine çalışıyorum.
-- **Yazılım & Veri:** Python, C ve SQL ile yazılım temellerimi güçlendiriyor, makine öğrenmesi alanında ilk uygulamalı çalışmalarımı yürütüyorum.
-- **Hedef:** Yeni projeler üretmek, açık kaynak dünyasında deneyim kazanmak ve staj/proje iş birliklerine açık olmak.
-
----
+- **Yapay Zeka & Veri (Asıl Odak):** Python, C ve SQL kullanarak algoritma temellerimi güçlendiriyor; Makine Öğrenmesi (Machine Learning) ve veri analitiği üzerine uygulamalı çalışmalar yürütüyorum.
+- **Oyun Geliştirme (Hobi):** Boş zamanlarımda Unity (C#) ve Blender ile hobi amaçlı küçük çaplı 2D/3D oyun denemeleri ve asset prototipleri yapıyorum.
+- **Hedef:** Veri ve yapay zeka odaklı projelerde deneyim kazanmak, kendimi bu alanda uzmanlaştırmak ve gelişimime katkı sağlayacak staj/iş birliklerine açık olmak.
 
 ### Kullandığım ve Öğrendiğim Teknolojiler
 
