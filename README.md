@@ -36,9 +36,11 @@ Bilgisayar Mühendisliği öğrencisi olarak asıl hedefim ve tutkum olan yapay 
 
 ### Canlı GitHub İstatistiklerim
 
+
+
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kerembass&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub İstatistikleri" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kerembass&layout=compact&theme=tokyonight&hide_border=true" alt="En Çok Kullanılan Diller" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=kerembass&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub İstatistikleri" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kerembass&layout=compact&theme=tokyonight&hide_border=true" alt="En Çok Kullanılan Diller" />
 </p>
 
 ---
